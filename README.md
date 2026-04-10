@@ -209,7 +209,7 @@ GET /api/queue/size
 | Database   | MySQL 8                     |
 | ORM        | Spring Data JPA / Hibernate |
 | Build Tool | Maven                       |
-| Lombok     | ❌ Not used                  |
+
 
 ---
 
